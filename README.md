@@ -9,6 +9,8 @@
 
 ---
 
+**On this page** · [Overview](#-overview) · [Features](#-features) · [Tech Stack](#-tech-stack) · [Quick Start](#-quick-start) · [Project Structure](#-project-structure)
+
 ## 📋 Overview
 
 **Interactive Landing Page Design** is a modern, fully-responsive landing page with smooth animations, interactive elements, and a polished UI. This project is built from a Figma design and implements best practices for web development with React and modern CSS/animations.
